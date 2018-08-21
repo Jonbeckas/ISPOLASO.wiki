@@ -1,2 +1,2 @@
 # ISPOLASO WIKI
-[[Zur client.php/Rundenzähler|WikiLink]]
+[[Zur client.php/Rundenzähler|Client.php oder der Rundenzähler]]
