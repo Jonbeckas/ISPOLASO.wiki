@@ -1,4 +1,4 @@
 # ISPOLASO WIKI
-Zur [[client.php/Rundenzähler|Client.php oder der Rundenzähler]]
+Zur [[client.php/Rundenzähler|Client.php Rundenzähler]]
 
 Zur [[settings.php/Settings|setting.php Settings]]
