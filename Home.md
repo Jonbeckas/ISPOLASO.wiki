@@ -1,1 +1,2 @@
-Welcome to the ISPOLASO wiki!
+# ISPOLASO WIKI
+[[Zur client.php/Rundenzähler|WikiLink]]
