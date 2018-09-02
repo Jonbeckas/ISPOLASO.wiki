@@ -1,3 +1,6 @@
+# Admin Reseten (Stufe -1)
+Setzt die Anwesenheit bei noch eingelogten Admins wieder auf 0
+
 # MYSQL Befehl (Stufe -1)
 Führt einen MYSQL Befehl aus und gibt Rückmeldung
 
