@@ -26,3 +26,6 @@ ADMINNAME durch den Name des Benutzers ersetzen
 PASSWORD durch den eben erzeugten php passwort hash
 TABLE durch den Namen deiner Tabelle
 
+
+Weiter gehts auf: https://github.com/Jonbeckas/ISPOLASO/wiki/setting.php-Settings
+Dannach einfach die ensprechende website aufrufen
