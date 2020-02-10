@@ -1,7 +1,7 @@
 # ISPOLASO WIKI
 [[Zur Client.php/Rundenzähler|Client.php Rundenzähler]]
 
-[[Zur settings.php/Settings|setting.php Settings]]
+[[Zur Installation|Installation]]
 
 [[Zur settings.php/Settings|setting.php Settings]]
 
